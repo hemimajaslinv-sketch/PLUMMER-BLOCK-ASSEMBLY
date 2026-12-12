@@ -45,6 +45,8 @@ Bolts in shear	T = n × τ × (π/4) × d_b² × (PCD / 2)	n = 4, d_b = 16 mm, P
 The design torque is the smallest of these capacities. The power transmitted at speed N is P = T × 2πN / 60.
 
 Dimensions read from the drawing (mm)
+![Uploading image.png…]()
+
 
 Shaft diameter: 50 (φ50), keyway 14 × 5, key length 76, key taper 1:100
 Hub outer diameter: 96 (φ96), hub length 44 on one flange and 30 on the other
@@ -86,6 +88,8 @@ Compare the design torque with the measured failure torque.
 Identify which component failed in the test (for example, the key sheared or crushed, or a bolt yielded) and compare it with the governing mode.
 Discuss the reasons for any difference, such as friction at the flange faces, which the calculation does not include.
 ## 5. Output:
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/63c515e6-8a31-44aa-a00e-8b916ffa6ac7" />
+
 ## 8. Conclusion
 
 The flanged coupling can safely transmit a torque of about 475 N-m, which corresponds to about 71.6 kW at 1440 rpm. Key crushing governs the design. The shaft, hub, and bolts all have adequate margin.
